@@ -81,9 +81,8 @@
                     </div>
 
                     <button type="submit" class="btn btn-primary">Registrar</button>
-                    <button type="submit" formmethod="get" class="btn btn-warning">
-                        Listar
-                    </button>
+                    <a href="${pageContext.request.contextPath}/SucursalServlet"
+   					class="btn btn-warning"> Listar</a>
                 </form>
             </div>
         </div>
