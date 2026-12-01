@@ -61,13 +61,13 @@ public class SucursalModel implements SucursalInterface {
 
         try {
             cn = MysqlConexion.getConexion();
-            String sql = "SELECT * FROM sucursal ORDER BY id DESC";
+            String sql = "SELECT * FROM sucursal ORDER BY id_sucursal DESC";
             psm = cn.prepareStatement(sql);
             rs = psm.executeQuery();
 
             while (rs.next()) {
                 Sucursal sucursal = new Sucursal();
-                sucursal.setId(rs.getInt("id"));
+                sucursal.setId(rs.getInt("id_sucursal"));
                 sucursal.setNombre(rs.getString("nombre"));
                 sucursal.setRegion(rs.getString("region"));
                 sucursal.setProvincia(rs.getString("provincia"));
